@@ -1,0 +1,254 @@
+{
+  "config": {
+    "name": "baseline",
+    "preprocessing": {
+      "encoding_fix": "apostrophe",
+      "remove_stop_words": false,
+      "drop_empty": true
+    },
+    "model": {
+      "kernel": "rbf",
+      "C": 1.0,
+      "class_weight": "raw_counts"
+    },
+    "seed": 42
+  },
+  "split": "dev",
+  "rows": 1178,
+  "metrics": {
+    "accuracy": 0.5271646859083192,
+    "balanced_accuracy": 0.28561452729336717,
+    "macro_f1": 0.3077350044021842,
+    "weighted_f1": 0.47852661647469164
+  },
+  "always_neutral": {
+    "accuracy": 0.4168081494057725,
+    "balanced_accuracy": 0.125,
+    "macro_f1": 0.07354703415218694,
+    "weighted_f1": 0.24524002559404948
+  },
+  "per_class": {
+    "anger": {
+      "precision": 0.43478260869565216,
+      "recall": 0.11764705882352941,
+      "f1": 0.18518518518518517,
+      "support": 85
+    },
+    "disgust": {
+      "precision": 0.3333333333333333,
+      "recall": 0.08695652173913043,
+      "f1": 0.13793103448275862,
+      "support": 23
+    },
+    "fear": {
+      "precision": 0.2857142857142857,
+      "recall": 0.06896551724137931,
+      "f1": 0.1111111111111111,
+      "support": 29
+    },
+    "joy": {
+      "precision": 0.5154639175257731,
+      "recall": 0.4065040650406504,
+      "f1": 0.45454545454545453,
+      "support": 123
+    },
+    "neutral": {
+      "precision": 0.5910931174089069,
+      "recall": 0.8920570264765784,
+      "f1": 0.711038961038961,
+      "support": 491
+    },
+    "non-neutral": {
+      "precision": 0.3118811881188119,
+      "recall": 0.29439252336448596,
+      "f1": 0.30288461538461536,
+      "support": 214
+    },
+    "sadness": {
+      "precision": 0.625,
+      "recall": 0.08064516129032258,
+      "f1": 0.14285714285714285,
+      "support": 62
+    },
+    "surprise": {
+      "precision": 0.5425531914893617,
+      "recall": 0.33774834437086093,
+      "f1": 0.4163265306122449,
+      "support": 151
+    }
+  },
+  "confusion_matrix": {
+    "labels": [
+      "anger",
+      "disgust",
+      "fear",
+      "joy",
+      "neutral",
+      "non-neutral",
+      "sadness",
+      "surprise"
+    ],
+    "rows_actual": [
+      [
+        10,
+        1,
+        0,
+        5,
+        36,
+        27,
+        0,
+        6
+      ],
+      [
+        0,
+        2,
+        0,
+        1,
+        13,
+        6,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        2,
+        4,
+        10,
+        7,
+        0,
+        4
+      ],
+      [
+        0,
+        0,
+        0,
+        50,
+        45,
+        23,
+        0,
+        5
+      ],
+      [
+        2,
+        0,
+        1,
+        9,
+        438,
+        26,
+        3,
+        12
+      ],
+      [
+        6,
+        1,
+        0,
+        16,
+        114,
+        63,
+        0,
+        14
+      ],
+      [
+        0,
+        0,
+        1,
+        3,
+        36,
+        16,
+        5,
+        1
+      ],
+      [
+        4,
+        1,
+        3,
+        9,
+        49,
+        34,
+        0,
+        51
+      ]
+    ]
+  },
+  "intervals_95": {
+    "accuracy": [
+      0.4877035301417282,
+      0.5665911883196663
+    ],
+    "macro_f1": [
+      0.2678765994607533,
+      0.346560457205344
+    ]
+  },
+  "slices": {
+    "annotator_agreement": {
+      "no majority (1-2 votes)": {
+        "rows": 214,
+        "accuracy": 0.29439252336448596,
+        "neutral_share": 0.0
+      },
+      "3 of 5 votes": {
+        "rows": 371,
+        "accuracy": 0.4716981132075472,
+        "neutral_share": 0.4123989218328841
+      },
+      "4 of 5 votes": {
+        "rows": 349,
+        "accuracy": 0.5845272206303725,
+        "neutral_share": 0.5272206303724928
+      },
+      "5 of 5 votes": {
+        "rows": 244,
+        "accuracy": 0.7336065573770492,
+        "neutral_share": 0.6311475409836066
+      }
+    },
+    "utterance_length": {
+      "1-3 words": {
+        "rows": 312,
+        "accuracy": 0.6185897435897436,
+        "neutral_share": 0.47115384615384615
+      },
+      "4-8 words": {
+        "rows": 381,
+        "accuracy": 0.5249343832020997,
+        "neutral_share": 0.4146981627296588
+      },
+      "9-15 words": {
+        "rows": 319,
+        "accuracy": 0.47648902821316613,
+        "neutral_share": 0.3667711598746082
+      },
+      "16+ words": {
+        "rows": 166,
+        "accuracy": 0.4578313253012048,
+        "neutral_share": 0.41566265060240964
+      }
+    },
+    "text_seen_in_training": {
+      "seen": {
+        "rows": 206,
+        "accuracy": 0.6504854368932039,
+        "neutral_share": 0.49029126213592233
+      },
+      "unseen": {
+        "rows": 972,
+        "accuracy": 0.5010288065843621,
+        "neutral_share": 0.4012345679012346
+      }
+    },
+    "speaker": {
+      "main characters": {
+        "rows": 1016,
+        "accuracy": 0.5246062992125984,
+        "neutral_share": 0.4094488188976378
+      },
+      "other speakers": {
+        "rows": 162,
+        "accuracy": 0.5432098765432098,
+        "neutral_share": 0.46296296296296297
+      }
+    }
+  }
+}

@@ -1,0 +1,5 @@
+- Built an end-to-end Python NLP pipeline that classifies TV dialogue into eight emotion labels, expanding a graduate machine learning course project at George Washington University.
+- Analysed 14,503 crowd-labelled utterances from 1,000 dialogues, identifying a 26-to-1 class imbalance, limited annotator agreement, text-encoding errors and overlap between training and test data.
+- Engineered TF-IDF features with NLTK tokenisation and lemmatisation, trained SVM classifiers in scikit-learn, and applied K-Means to test whether emotions form natural text clusters.
+- Evaluated 36 SVM configurations by macro-F1 on development data, then assessed the chosen model using per-class metrics, dialogue-grouped cross-validation and bootstrap confidence intervals.
+- Corrected a class-weighting flaw, raising test macro-F1 from 0.323 to 0.351 and anger recall from 17% to 45%, while accuracy fell from 0.567 to 0.525.

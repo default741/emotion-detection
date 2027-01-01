@@ -1,0 +1,9 @@
+# Searched on the development split by macro-F1. The test split is never read.
+seed = 42
+encoding_fix = "cp1252"
+remove_stop_words = [false, true]
+class_weight = ["none", "balanced"]
+
+[grid]
+rbf = [0.1, 0.25, 0.5, 1.0, 2.0, 5.0]
+linear = [0.1, 0.3, 1.0]

@@ -1,0 +1,13 @@
+# Best macro-F1 on the development split (see configs/tuning.toml).
+name = "corrected"
+seed = 42
+
+[preprocessing]
+encoding_fix = "cp1252"
+remove_stop_words = false
+drop_empty = false
+
+[model]
+kernel = "rbf"
+C = 0.5
+class_weight = "balanced"

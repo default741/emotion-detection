@@ -100,6 +100,7 @@ uv run emotion-detection evaluate --config configs/baseline.toml --split test
 uv run emotion-detection evaluate --config configs/baseline_no_stop_words.toml --split test
 uv run emotion-detection learning-curve
 uv run emotion-detection cross-validate --config configs/baseline.toml
+uv run emotion-detection cross-validate --config configs/baseline.toml --original-protocol
 
 # Corrected model
 uv run emotion-detection tune

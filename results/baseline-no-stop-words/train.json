@@ -1,0 +1,174 @@
+{
+  "config": {
+    "name": "baseline-no-stop-words",
+    "preprocessing": {
+      "encoding_fix": "apostrophe",
+      "remove_stop_words": true,
+      "drop_empty": true
+    },
+    "model": {
+      "kernel": "rbf",
+      "C": 1.0,
+      "class_weight": "raw_counts"
+    },
+    "seed": 42
+  },
+  "split": "train",
+  "rows": 10521,
+  "metrics": {
+    "accuracy": 0.937363368501093,
+    "balanced_accuracy": 0.9021363557980266,
+    "macro_f1": 0.9339074470808831,
+    "weighted_f1": 0.9366677337453794
+  },
+  "always_neutral": {
+    "accuracy": 0.44853150841174794,
+    "balanced_accuracy": 0.125,
+    "macro_f1": 0.07741141732283464,
+    "weighted_f1": 0.27777167824081866
+  },
+  "per_class": {
+    "anger": {
+      "precision": 0.9933481152993349,
+      "recall": 0.8784313725490196,
+      "f1": 0.9323621227887617,
+      "support": 510
+    },
+    "disgust": {
+      "precision": 1.0,
+      "recall": 0.9208333333333333,
+      "f1": 0.9587852494577006,
+      "support": 240
+    },
+    "fear": {
+      "precision": 1.0,
+      "recall": 0.8918918918918919,
+      "f1": 0.9428571428571428,
+      "support": 185
+    },
+    "joy": {
+      "precision": 0.9568464730290457,
+      "recall": 0.8986749805144193,
+      "f1": 0.9268488745980707,
+      "support": 1283
+    },
+    "neutral": {
+      "precision": 0.914380229616657,
+      "recall": 0.9957618139436322,
+      "f1": 0.9533373909515115,
+      "support": 4719
+    },
+    "non-neutral": {
+      "precision": 0.936676798378926,
+      "recall": 0.9180734856007945,
+      "f1": 0.9272818455366099,
+      "support": 2014
+    },
+    "sadness": {
+      "precision": 1.0,
+      "recall": 0.8774928774928775,
+      "f1": 0.9347496206373292,
+      "support": 351
+    },
+    "surprise": {
+      "precision": 0.9631379962192816,
+      "recall": 0.8359310910582445,
+      "f1": 0.8950373298199386,
+      "support": 1219
+    }
+  },
+  "confusion_matrix": {
+    "labels": [
+      "anger",
+      "disgust",
+      "fear",
+      "joy",
+      "neutral",
+      "non-neutral",
+      "sadness",
+      "surprise"
+    ],
+    "rows_actual": [
+      [
+        448,
+        0,
+        0,
+        9,
+        14,
+        35,
+        0,
+        4
+      ],
+      [
+        1,
+        221,
+        0,
+        2,
+        8,
+        6,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        165,
+        1,
+        14,
+        3,
+        0,
+        2
+      ],
+      [
+        1,
+        0,
+        0,
+        1153,
+        99,
+        25,
+        0,
+        5
+      ],
+      [
+        0,
+        0,
+        0,
+        7,
+        4699,
+        9,
+        0,
+        4
+      ],
+      [
+        1,
+        0,
+        0,
+        24,
+        119,
+        1849,
+        0,
+        21
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        38,
+        4,
+        308,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        9,
+        148,
+        43,
+        0,
+        1019
+      ]
+    ]
+  }
+}

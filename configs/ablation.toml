@@ -1,0 +1,9 @@
+# Changes the class weights only, with the encoding fix applied. Compare with
+# results/baseline/dev.json, which also differs in the encoding fix.
+seed = 42
+encoding_fix = "cp1252"
+remove_stop_words = [false]
+class_weight = ["raw_counts", "none", "balanced"]
+
+[grid]
+rbf = [1.0]

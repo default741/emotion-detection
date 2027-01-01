@@ -1,0 +1,102 @@
+[
+  {
+    "rows": 1056,
+    "train_accuracy": 0.9810606060606061,
+    "dev_accuracy": 0.4932088285229202
+  },
+  {
+    "rows": 1556,
+    "train_accuracy": 0.9839331619537275,
+    "dev_accuracy": 0.5101867572156197
+  },
+  {
+    "rows": 2056,
+    "train_accuracy": 0.9771400778210116,
+    "dev_accuracy": 0.5161290322580645
+  },
+  {
+    "rows": 2556,
+    "train_accuracy": 0.9745696400625978,
+    "dev_accuracy": 0.5067911714770797
+  },
+  {
+    "rows": 3057,
+    "train_accuracy": 0.9735034347399412,
+    "dev_accuracy": 0.5050933786078099
+  },
+  {
+    "rows": 3557,
+    "train_accuracy": 0.9696373348327242,
+    "dev_accuracy": 0.5212224108658744
+  },
+  {
+    "rows": 4057,
+    "train_accuracy": 0.9689425684002958,
+    "dev_accuracy": 0.5161290322580645
+  },
+  {
+    "rows": 4557,
+    "train_accuracy": 0.9686197059468948,
+    "dev_accuracy": 0.5169779286926995
+  },
+  {
+    "rows": 5058,
+    "train_accuracy": 0.9673784104389087,
+    "dev_accuracy": 0.5195246179966044
+  },
+  {
+    "rows": 5558,
+    "train_accuracy": 0.9659949622166247,
+    "dev_accuracy": 0.5237691001697793
+  },
+  {
+    "rows": 6058,
+    "train_accuracy": 0.9655001650709806,
+    "dev_accuracy": 0.5254668930390493
+  },
+  {
+    "rows": 6558,
+    "train_accuracy": 0.9652333028362305,
+    "dev_accuracy": 0.5203735144312394
+  },
+  {
+    "rows": 7059,
+    "train_accuracy": 0.9648675449780422,
+    "dev_accuracy": 0.5237691001697793
+  },
+  {
+    "rows": 7559,
+    "train_accuracy": 0.9642809895488821,
+    "dev_accuracy": 0.5254668930390493
+  },
+  {
+    "rows": 8059,
+    "train_accuracy": 0.9635190470281673,
+    "dev_accuracy": 0.5280135823429541
+  },
+  {
+    "rows": 8559,
+    "train_accuracy": 0.9629629629629629,
+    "dev_accuracy": 0.5288624787775892
+  },
+  {
+    "rows": 9060,
+    "train_accuracy": 0.9622516556291391,
+    "dev_accuracy": 0.530560271646859
+  },
+  {
+    "rows": 9560,
+    "train_accuracy": 0.9617154811715481,
+    "dev_accuracy": 0.5254668930390493
+  },
+  {
+    "rows": 10060,
+    "train_accuracy": 0.960934393638171,
+    "dev_accuracy": 0.533955857385399
+  },
+  {
+    "rows": 10561,
+    "train_accuracy": 0.9601363507243632,
+    "dev_accuracy": 0.5271646859083192
+  }
+]

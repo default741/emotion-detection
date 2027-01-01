@@ -1,0 +1,92 @@
+{
+  "train_repeated_rows": 1573,
+  "train_texts_with_conflicting_labels": 171,
+  "splits": {
+    "train": {
+      "dialogues": 720,
+      "utterances": 10561,
+      "speakers": 264,
+      "main_character_share": 0.8327809866489916,
+      "labels": {
+        "anger": 513,
+        "disgust": 240,
+        "fear": 185,
+        "joy": 1283,
+        "neutral": 4752,
+        "non-neutral": 2017,
+        "sadness": 351,
+        "surprise": 1220
+      },
+      "majority_votes": {
+        "1": 52,
+        "2": 1965,
+        "3": 3486,
+        "4": 2902,
+        "5": 2156
+      },
+      "label_rule_mismatches": 0
+    },
+    "dev": {
+      "dialogues": 80,
+      "utterances": 1178,
+      "speakers": 48,
+      "main_character_share": 0.8624787775891342,
+      "labels": {
+        "anger": 85,
+        "disgust": 23,
+        "fear": 29,
+        "joy": 123,
+        "neutral": 491,
+        "non-neutral": 214,
+        "sadness": 62,
+        "surprise": 151
+      },
+      "majority_votes": {
+        "1": 7,
+        "2": 207,
+        "3": 371,
+        "4": 349,
+        "5": 244
+      },
+      "label_rule_mismatches": 0,
+      "overlap_with_train": {
+        "text_rows": 206,
+        "text_share": 0.17487266553480477,
+        "text_rows_5_or_more_words": 4,
+        "speaker_share": 0.9685908319185059,
+        "identical_dialogues": 0
+      }
+    },
+    "test": {
+      "dialogues": 200,
+      "utterances": 2764,
+      "speakers": 101,
+      "main_character_share": 0.8277858176555717,
+      "labels": {
+        "anger": 161,
+        "disgust": 68,
+        "fear": 32,
+        "joy": 304,
+        "neutral": 1287,
+        "non-neutral": 541,
+        "sadness": 85,
+        "surprise": 286
+      },
+      "majority_votes": {
+        "1": 15,
+        "2": 526,
+        "3": 922,
+        "4": 722,
+        "5": 579
+      },
+      "label_rule_mismatches": 0,
+      "overlap_with_train": {
+        "text_rows": 480,
+        "text_share": 0.1736613603473227,
+        "text_rows_5_or_more_words": 14,
+        "speaker_share": 0.9591172214182344,
+        "identical_dialogues": 0
+      }
+    }
+  }
+}

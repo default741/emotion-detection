@@ -1,0 +1,673 @@
+{
+  "original": {
+    "stop_words_kept": {
+      "k": 7,
+      "variance_kept_by_2d_projection": 0.036787432859366226,
+      "agreement": {
+        "adjusted_rand_index": 0.08561802892747492,
+        "normalised_mutual_information": 0.08174822636394297
+      },
+      "composition": [
+        {
+          "cluster": 1,
+          "rows": 1459,
+          "shares": {
+            "anger": 0.08704592186429061,
+            "disgust": 0.02193283070596299,
+            "fear": 0.009595613433858808,
+            "joy": 0.22001370801919123,
+            "neutral": 0.23646333104866346,
+            "non-neutral": 0.21590130226182316,
+            "sadness": 0.00822481151473612,
+            "surprise": 0.2008224811514736
+          }
+        },
+        {
+          "cluster": 2,
+          "rows": 1463,
+          "shares": {
+            "anger": 0.09227614490772386,
+            "disgust": 0.017088174982911826,
+            "fear": 0.02323991797676008,
+            "joy": 0.14285714285714285,
+            "neutral": 0.2679425837320574,
+            "non-neutral": 0.2535885167464115,
+            "sadness": 0.012303485987696514,
+            "surprise": 0.19070403280929596
+          }
+        },
+        {
+          "cluster": 3,
+          "rows": 940,
+          "shares": {
+            "anger": 0.11063829787234042,
+            "disgust": 0.02021276595744681,
+            "fear": 0.01276595744680851,
+            "joy": 0.24893617021276596,
+            "neutral": 0.09787234042553192,
+            "non-neutral": 0.21382978723404256,
+            "sadness": 0.002127659574468085,
+            "surprise": 0.2936170212765957
+          }
+        },
+        {
+          "cluster": 4,
+          "rows": 2819,
+          "shares": {
+            "anger": 0.021284143313231644,
+            "disgust": 0.025186236253990777,
+            "fear": 0.019510464703795673,
+            "joy": 0.07449450159631076,
+            "neutral": 0.6048244058176658,
+            "non-neutral": 0.17027314650585315,
+            "sadness": 0.047534586732884,
+            "surprise": 0.03689251507626818
+          }
+        },
+        {
+          "cluster": 5,
+          "rows": 234,
+          "shares": {
+            "anger": 0.05128205128205128,
+            "disgust": 0.004273504273504274,
+            "fear": 0.0,
+            "joy": 0.27350427350427353,
+            "neutral": 0.09401709401709402,
+            "non-neutral": 0.1581196581196581,
+            "sadness": 0.0,
+            "surprise": 0.4188034188034188
+          }
+        },
+        {
+          "cluster": 6,
+          "rows": 2207,
+          "shares": {
+            "anger": 0.015405527865881287,
+            "disgust": 0.027639329406434075,
+            "fear": 0.01676483914816493,
+            "joy": 0.07113729043951064,
+            "neutral": 0.6338921613049389,
+            "non-neutral": 0.14816492976891707,
+            "sadness": 0.028545536927956503,
+            "surprise": 0.05845038513819665
+          }
+        },
+        {
+          "cluster": 7,
+          "rows": 1439,
+          "shares": {
+            "anger": 0.02849200833912439,
+            "disgust": 0.021542738012508687,
+            "fear": 0.022932592077831826,
+            "joy": 0.061153578874218205,
+            "neutral": 0.5538568450312717,
+            "non-neutral": 0.19874913134120917,
+            "sadness": 0.0847810979847116,
+            "surprise": 0.02849200833912439
+          }
+        }
+      ],
+      "top_terms": [
+        [
+          "!",
+          "?",
+          "hey",
+          "be",
+          ",",
+          "you"
+        ],
+        [
+          "?",
+          "!",
+          "be",
+          "you",
+          "do",
+          ","
+        ],
+        [
+          "!",
+          "?",
+          "what",
+          "oh",
+          "no",
+          "yeah"
+        ],
+        [
+          ".",
+          ",",
+          "be",
+          "i",
+          "you",
+          "okay"
+        ],
+        [
+          "!",
+          "hey",
+          "what",
+          "?",
+          "oh",
+          "my"
+        ],
+        [
+          ".",
+          ",",
+          "?",
+          "the",
+          "be",
+          "a"
+        ],
+        [
+          "i",
+          ",",
+          ".",
+          "be",
+          "you",
+          "not"
+        ]
+      ],
+      "elbow": [
+        {
+          "k": 1,
+          "inertia": 10020.7042143875,
+          "adjusted_rand_index": 0.0,
+          "normalised_mutual_information": 0.0
+        },
+        {
+          "k": 2,
+          "inertia": 9833.610095649314,
+          "adjusted_rand_index": 0.13878868037403203,
+          "normalised_mutual_information": 0.08821278910618753
+        },
+        {
+          "k": 3,
+          "inertia": 9661.928355745908,
+          "adjusted_rand_index": 0.15611319634332416,
+          "normalised_mutual_information": 0.12366857184970537
+        },
+        {
+          "k": 4,
+          "inertia": 9551.121543402292,
+          "adjusted_rand_index": 0.15971163661578452,
+          "normalised_mutual_information": 0.12591130260365785
+        },
+        {
+          "k": 5,
+          "inertia": 9448.756403505822,
+          "adjusted_rand_index": 0.14705802223544717,
+          "normalised_mutual_information": 0.12206791582121325
+        },
+        {
+          "k": 6,
+          "inertia": 9368.849096861855,
+          "adjusted_rand_index": 0.11540401732989852,
+          "normalised_mutual_information": 0.10259159999074073
+        },
+        {
+          "k": 7,
+          "inertia": 9340.82708780616,
+          "adjusted_rand_index": 0.10547399134591176,
+          "normalised_mutual_information": 0.09882107322116783
+        },
+        {
+          "k": 8,
+          "inertia": 9378.283914769463,
+          "adjusted_rand_index": 0.07240434896738834,
+          "normalised_mutual_information": 0.07833526563702313
+        },
+        {
+          "k": 9,
+          "inertia": 9298.255001771091,
+          "adjusted_rand_index": 0.07700440110946548,
+          "normalised_mutual_information": 0.08621775799631663
+        },
+        {
+          "k": 10,
+          "inertia": 9255.109386529633,
+          "adjusted_rand_index": 0.07843074526213262,
+          "normalised_mutual_information": 0.0850690350775763
+        },
+        {
+          "k": 11,
+          "inertia": 9157.671515913378,
+          "adjusted_rand_index": 0.06921655708455933,
+          "normalised_mutual_information": 0.082029335965629
+        },
+        {
+          "k": 12,
+          "inertia": 9075.967347708245,
+          "adjusted_rand_index": 0.0656959910142793,
+          "normalised_mutual_information": 0.07971939257898081
+        },
+        {
+          "k": 13,
+          "inertia": 9035.86223208139,
+          "adjusted_rand_index": 0.04946043895289812,
+          "normalised_mutual_information": 0.07539590951226012
+        },
+        {
+          "k": 14,
+          "inertia": 9009.820460625886,
+          "adjusted_rand_index": 0.038478064680246275,
+          "normalised_mutual_information": 0.074506103484941
+        }
+      ]
+    },
+    "stop_words_removed": {
+      "k": 10,
+      "variance_kept_by_2d_projection": 0.051889237303631194,
+      "agreement": {
+        "adjusted_rand_index": 0.04339540809138186,
+        "normalised_mutual_information": 0.07186251119063695
+      },
+      "composition": [
+        {
+          "cluster": 1,
+          "rows": 463,
+          "shares": {
+            "anger": 0.06047516198704104,
+            "disgust": 0.019438444924406047,
+            "fear": 0.02591792656587473,
+            "joy": 0.23758099352051837,
+            "neutral": 0.20518358531317496,
+            "non-neutral": 0.20950323974082075,
+            "sadness": 0.01079913606911447,
+            "surprise": 0.23110151187904968
+          }
+        },
+        {
+          "cluster": 2,
+          "rows": 1247,
+          "shares": {
+            "anger": 0.015236567762630313,
+            "disgust": 0.02165196471531676,
+            "fear": 0.020850040096230954,
+            "joy": 0.07618283881315156,
+            "neutral": 0.6142742582197274,
+            "non-neutral": 0.16920609462710506,
+            "sadness": 0.052125100240577385,
+            "surprise": 0.030473135525260625
+          }
+        },
+        {
+          "cluster": 3,
+          "rows": 424,
+          "shares": {
+            "anger": 0.08254716981132075,
+            "disgust": 0.01179245283018868,
+            "fear": 0.009433962264150943,
+            "joy": 0.04009433962264151,
+            "neutral": 0.2641509433962264,
+            "non-neutral": 0.15330188679245282,
+            "sadness": 0.0,
+            "surprise": 0.4386792452830189
+          }
+        },
+        {
+          "cluster": 4,
+          "rows": 1734,
+          "shares": {
+            "anger": 0.01730103806228374,
+            "disgust": 0.030565167243367934,
+            "fear": 0.02306805074971165,
+            "joy": 0.08708189158016148,
+            "neutral": 0.5916955017301038,
+            "non-neutral": 0.17416378316032297,
+            "sadness": 0.049019607843137254,
+            "surprise": 0.02710495963091119
+          }
+        },
+        {
+          "cluster": 5,
+          "rows": 1018,
+          "shares": {
+            "anger": 0.08153241650294696,
+            "disgust": 0.0137524557956778,
+            "fear": 0.01669941060903733,
+            "joy": 0.2082514734774067,
+            "neutral": 0.20726915520628683,
+            "non-neutral": 0.20333988212180745,
+            "sadness": 0.004911591355599214,
+            "surprise": 0.2642436149312377
+          }
+        },
+        {
+          "cluster": 6,
+          "rows": 495,
+          "shares": {
+            "anger": 0.010101010101010102,
+            "disgust": 0.012121212121212121,
+            "fear": 0.014141414141414142,
+            "joy": 0.046464646464646465,
+            "neutral": 0.7373737373737373,
+            "non-neutral": 0.10303030303030303,
+            "sadness": 0.06060606060606061,
+            "surprise": 0.01616161616161616
+          }
+        },
+        {
+          "cluster": 7,
+          "rows": 1951,
+          "shares": {
+            "anger": 0.01742696053305997,
+            "disgust": 0.028703229113275244,
+            "fear": 0.018452075858534086,
+            "joy": 0.07739620707329574,
+            "neutral": 0.6125064069707842,
+            "non-neutral": 0.16043054843669913,
+            "sadness": 0.05740645822655049,
+            "surprise": 0.027678113787801127
+          }
+        },
+        {
+          "cluster": 8,
+          "rows": 1832,
+          "shares": {
+            "anger": 0.0982532751091703,
+            "disgust": 0.025109170305676855,
+            "fear": 0.012554585152838428,
+            "joy": 0.16648471615720525,
+            "neutral": 0.26746724890829693,
+            "non-neutral": 0.2418122270742358,
+            "sadness": 0.006550218340611353,
+            "surprise": 0.18176855895196506
+          }
+        },
+        {
+          "cluster": 9,
+          "rows": 1244,
+          "shares": {
+            "anger": 0.07636655948553055,
+            "disgust": 0.01929260450160772,
+            "fear": 0.01607717041800643,
+            "joy": 0.17443729903536978,
+            "neutral": 0.295016077170418,
+            "non-neutral": 0.2516077170418006,
+            "sadness": 0.02572347266881029,
+            "surprise": 0.1414790996784566
+          }
+        },
+        {
+          "cluster": 10,
+          "rows": 113,
+          "shares": {
+            "anger": 0.008849557522123894,
+            "disgust": 0.0,
+            "fear": 0.0,
+            "joy": 0.017699115044247787,
+            "neutral": 0.8141592920353983,
+            "non-neutral": 0.10619469026548672,
+            "sadness": 0.04424778761061947,
+            "surprise": 0.008849557522123894
+          }
+        }
+      ],
+      "top_terms": [
+        [
+          "!",
+          "oh",
+          ",",
+          "yeah",
+          "?",
+          "okay"
+        ],
+        [
+          ".",
+          ",",
+          "right",
+          "oh",
+          "know",
+          "hey"
+        ],
+        [
+          "?",
+          "!",
+          "really",
+          "hey",
+          "go",
+          ","
+        ],
+        [
+          ".",
+          ",",
+          "...",
+          "get",
+          "well",
+          "think"
+        ],
+        [
+          "!",
+          "?",
+          "hey",
+          "go",
+          "really",
+          "hi"
+        ],
+        [
+          ".",
+          "okay",
+          "yeah",
+          ",",
+          "oh",
+          "go"
+        ],
+        [
+          ".",
+          ",",
+          "well",
+          "go",
+          "get",
+          "know"
+        ],
+        [
+          "!",
+          "?",
+          ",",
+          "go",
+          "get",
+          "want"
+        ],
+        [
+          ",",
+          "!",
+          "?",
+          ".",
+          "oh",
+          "go"
+        ],
+        [
+          ".",
+          ",",
+          "okay",
+          "oh",
+          "sorry",
+          "yeah"
+        ]
+      ],
+      "elbow": [
+        {
+          "k": 1,
+          "inertia": 10075.267307245473,
+          "adjusted_rand_index": 0.0,
+          "normalised_mutual_information": 0.0
+        },
+        {
+          "k": 2,
+          "inertia": 9922.797668780315,
+          "adjusted_rand_index": 0.026367048032660195,
+          "normalised_mutual_information": 0.0401694830116698
+        },
+        {
+          "k": 3,
+          "inertia": 9690.716582604895,
+          "adjusted_rand_index": 0.10546141416845858,
+          "normalised_mutual_information": 0.09467567050010352
+        },
+        {
+          "k": 4,
+          "inertia": 9461.196134899064,
+          "adjusted_rand_index": 0.09255186633711908,
+          "normalised_mutual_information": 0.1101954958018707
+        },
+        {
+          "k": 5,
+          "inertia": 9424.700010752493,
+          "adjusted_rand_index": 0.09232250571517123,
+          "normalised_mutual_information": 0.10544831151772287
+        },
+        {
+          "k": 6,
+          "inertia": 9364.418122329742,
+          "adjusted_rand_index": 0.09031182521919574,
+          "normalised_mutual_information": 0.1014905937196282
+        },
+        {
+          "k": 7,
+          "inertia": 9513.712202705312,
+          "adjusted_rand_index": 0.0784750830146573,
+          "normalised_mutual_information": 0.07527976916452331
+        },
+        {
+          "k": 8,
+          "inertia": 9233.664169700072,
+          "adjusted_rand_index": 0.09361751811346872,
+          "normalised_mutual_information": 0.09605056853343723
+        },
+        {
+          "k": 9,
+          "inertia": 9177.19439059694,
+          "adjusted_rand_index": 0.08981218520108451,
+          "normalised_mutual_information": 0.09269753595887018
+        },
+        {
+          "k": 10,
+          "inertia": 9113.78265776289,
+          "adjusted_rand_index": 0.08412597119905074,
+          "normalised_mutual_information": 0.09022490016343349
+        },
+        {
+          "k": 11,
+          "inertia": 9112.177723579543,
+          "adjusted_rand_index": 0.08422720678069018,
+          "normalised_mutual_information": 0.09032563006698992
+        },
+        {
+          "k": 12,
+          "inertia": 9078.0481594848,
+          "adjusted_rand_index": 0.08286241576315188,
+          "normalised_mutual_information": 0.08687116732188041
+        },
+        {
+          "k": 13,
+          "inertia": 8962.115138294164,
+          "adjusted_rand_index": 0.058400233420635744,
+          "normalised_mutual_information": 0.0839717237679618
+        },
+        {
+          "k": 14,
+          "inertia": 8906.25830382586,
+          "adjusted_rand_index": 0.040113778692554614,
+          "normalised_mutual_information": 0.07328623942908492
+        }
+      ]
+    }
+  },
+  "sweep": [
+    {
+      "k": 1,
+      "inertia": 10020.377580982742,
+      "adjusted_rand_index": 0.0,
+      "normalised_mutual_information": 0.0
+    },
+    {
+      "k": 2,
+      "inertia": 9821.032945277862,
+      "adjusted_rand_index": 0.15877969447471,
+      "normalised_mutual_information": 0.10810464843580272,
+      "silhouette": 0.019309550241166547
+    },
+    {
+      "k": 3,
+      "inertia": 9661.392508566112,
+      "adjusted_rand_index": 0.15467045319720843,
+      "normalised_mutual_information": 0.12263344299617404,
+      "silhouette": 0.022598790156665736
+    },
+    {
+      "k": 4,
+      "inertia": 9550.854853170616,
+      "adjusted_rand_index": 0.15969824529326299,
+      "normalised_mutual_information": 0.12566552632216318,
+      "silhouette": 0.024098935640291794
+    },
+    {
+      "k": 5,
+      "inertia": 9448.390636920602,
+      "adjusted_rand_index": 0.14750019447556828,
+      "normalised_mutual_information": 0.12208589188408576,
+      "silhouette": 0.022269317336936226
+    },
+    {
+      "k": 6,
+      "inertia": 9374.2857451897,
+      "adjusted_rand_index": 0.0951451812536266,
+      "normalised_mutual_information": 0.09056257099313753,
+      "silhouette": 0.022809510055851225
+    },
+    {
+      "k": 7,
+      "inertia": 9265.082484117125,
+      "adjusted_rand_index": 0.10399922259146288,
+      "normalised_mutual_information": 0.0958387953882926,
+      "silhouette": 0.02720485375057882
+    },
+    {
+      "k": 8,
+      "inertia": 9241.084882523824,
+      "adjusted_rand_index": 0.06628112122487181,
+      "normalised_mutual_information": 0.09443988686206355,
+      "silhouette": 0.02209792711721021
+    },
+    {
+      "k": 9,
+      "inertia": 9149.893363705545,
+      "adjusted_rand_index": 0.07636303000296643,
+      "normalised_mutual_information": 0.09878247736870575,
+      "silhouette": 0.024606305315421635
+    },
+    {
+      "k": 10,
+      "inertia": 9107.504977896127,
+      "adjusted_rand_index": 0.06439850327307893,
+      "normalised_mutual_information": 0.08410661020922909,
+      "silhouette": 0.025753584177967498
+    },
+    {
+      "k": 11,
+      "inertia": 9041.716820767695,
+      "adjusted_rand_index": 0.09153275261658442,
+      "normalised_mutual_information": 0.0936662006046115,
+      "silhouette": 0.029783124324192944
+    },
+    {
+      "k": 12,
+      "inertia": 8969.815163050767,
+      "adjusted_rand_index": 0.05071712671228763,
+      "normalised_mutual_information": 0.08375074278557162,
+      "silhouette": 0.031558168247854464
+    },
+    {
+      "k": 13,
+      "inertia": 8896.640380993915,
+      "adjusted_rand_index": 0.0710982888897222,
+      "normalised_mutual_information": 0.09001444825029666,
+      "silhouette": 0.033674874409836165
+    },
+    {
+      "k": 14,
+      "inertia": 8868.938600444606,
+      "adjusted_rand_index": 0.06250544641847736,
+      "normalised_mutual_information": 0.08316388848493293,
+      "silhouette": 0.03532604720289634
+    }
+  ]
+}

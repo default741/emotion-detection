@@ -1,0 +1,14 @@
+# The model submitted for the course, stop words kept.
+# class_weight = "raw_counts" is a known flaw, kept so the original can be reproduced.
+name = "baseline"
+seed = 42
+
+[preprocessing]
+encoding_fix = "apostrophe"
+remove_stop_words = false
+drop_empty = true
+
+[model]
+kernel = "rbf"
+C = 1.0
+class_weight = "raw_counts"

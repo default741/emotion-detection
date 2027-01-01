@@ -1,0 +1,19 @@
+# Private or restricted material: never commit
+/original_submission/
+/data/raw/
+EmotionLines/
+
+# Derived from the dataset (CC BY-NC-ND 4.0), so kept local
+/models/
+
+# Python and tooling
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+dist/
+build/

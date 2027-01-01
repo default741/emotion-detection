@@ -152,7 +152,7 @@ More detail is in [Ethics and limitations](docs/reports/08-ethics-and-limitation
 
 ## Credits
 
-- **Author:** Abde Manaaf Ghadiali
+- **Author:** Abde Manaaf Ghadiali (individual project)
 - **Assignment design:** CSCI 6364 course staff, George Washington University. The assignment text is not included.
 - **Dataset:** Hsu, Chen, Kuo, Huang and Ku (2018), [EmotionLines](https://aclanthology.org/L18-1252/).
 - **Software:** scikit-learn, NLTK (with WordNet), contractions, pandas, NumPy, SciPy and Matplotlib.
@@ -160,4 +160,4 @@ More detail is in [Ethics and limitations](docs/reports/08-ethics-and-limitation
 
 ## Licence
 
-No licence has been chosen for this code yet, so default copyright applies. The dataset has its own terms.
+The code is available under the [MIT licence](LICENSE). The dataset is not included and has its own terms.
